@@ -32,7 +32,7 @@ No Arduíno podemos mandar da seguinte forma.
 
 ### Mandando dados
 
-Os botoes seguem o seguinte esquema de envio. Quando pressionado botão, envia a informação armazenada no correspondente botão pressionado apenas uma vez, e apos isso envia um carácter ' ; ', quando qualquer botão é solto, ele envia uma informação igual para todos uma vez.
+Os botoes seguem o seguinte esquema de envio. Quando pressionado botão, envia a informação armazenada no correspondente botão pressionado apenas uma vez, e apos isso envia um carácter ' ; ' no final da mensagem, quando qualquer botão é solto, ele envia uma informação igual para todos uma vez.
 
 Enviando esse carácter ' ; ' no final, podemos mandar textos para Arduíno com tranquilidade, já que no Arduíno existe um método de recebimento chamado `Serial.readStringUntil();`, que recebe como parâmetro um carácter, a função dele é esperar toda a informação chegar ate o carácter informado, no nosso caso o ele espera ate chegar o > ' ; ', depois disso concatena(junta) toda os dados recebidos excluindo o ';' e coloca na sua respectiva variável.
 
